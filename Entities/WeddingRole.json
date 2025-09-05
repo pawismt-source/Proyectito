@@ -1,0 +1,51 @@
+{
+  "name": "WeddingRole",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "format": "email",
+      "description": "User's email address"
+    },
+    "role": {
+      "type": "string",
+      "enum": [
+        "bride",
+        "groom",
+        "coordinator",
+        "family_member",
+        "wedding_party"
+      ],
+      "description": "Role in the wedding"
+    },
+    "permissions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "view_all",
+          "edit_budget",
+          "edit_guests",
+          "edit_tasks",
+          "edit_suppliers",
+          "edit_venues",
+          "manage_seating"
+        ]
+      },
+      "description": "Permissions for this role"
+    },
+    "name": {
+      "type": "string",
+      "description": "Person's name"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Contact phone number"
+    }
+  },
+  "required": [
+    "user_email",
+    "role",
+    "name"
+  ]
+}

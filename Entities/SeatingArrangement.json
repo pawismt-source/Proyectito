@@ -1,0 +1,30 @@
+{
+  "name": "SeatingArrangement",
+  "type": "object",
+  "properties": {
+    "table_number": {
+      "type": "number",
+      "description": "Table number"
+    },
+    "table_name": {
+      "type": "string",
+      "description": "Custom table name"
+    },
+    "guest_id": {
+      "type": "string",
+      "description": "ID of the guest"
+    },
+    "seat_position": {
+      "type": "number",
+      "description": "Seat position at the table"
+    },
+    "special_notes": {
+      "type": "string",
+      "description": "Special seating requirements or notes"
+    }
+  },
+  "required": [
+    "table_number",
+    "guest_id"
+  ]
+}

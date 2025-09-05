@@ -1,0 +1,93 @@
+{
+  "name": "Venue",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Venue name"
+    },
+    "address": {
+      "type": "string",
+      "description": "Venue address"
+    },
+    "contact_person": {
+      "type": "string",
+      "description": "Venue contact person"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "description": "Venue contact email"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Venue phone number"
+    },
+    "website": {
+      "type": "string",
+      "description": "Venue website"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "ceremony",
+        "reception",
+        "both"
+      ],
+      "description": "What the venue will be used for"
+    },
+    "capacity": {
+      "type": "number",
+      "description": "Maximum guest capacity"
+    },
+    "price_per_person": {
+      "type": "number",
+      "description": "Cost per guest"
+    },
+    "total_cost": {
+      "type": "number",
+      "description": "Total venue cost"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "considering",
+        "visited",
+        "quote_requested",
+        "booked",
+        "contract_signed"
+      ],
+      "default": "considering",
+      "description": "Current status with venue"
+    },
+    "available_dates": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "date"
+      },
+      "description": "Available dates for the venue"
+    },
+    "amenities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Venue amenities and features"
+    },
+    "rating": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 5,
+      "description": "Rating out of 5 stars"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes about venue"
+    }
+  },
+  "required": [
+    "name",
+    "type"
+  ]
+}

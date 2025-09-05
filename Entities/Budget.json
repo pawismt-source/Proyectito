@@ -1,0 +1,55 @@
+{
+  "name": "Budget",
+  "type": "object",
+  "properties": {
+    "category": {
+      "type": "string",
+      "enum": [
+        "venue",
+        "catering",
+        "photography",
+        "flowers",
+        "music",
+        "attire",
+        "transportation",
+        "decorations",
+        "stationery",
+        "rings",
+        "honeymoon",
+        "miscellaneous"
+      ],
+      "description": "Budget category"
+    },
+    "item_name": {
+      "type": "string",
+      "description": "Name of the budget item"
+    },
+    "budgeted_amount": {
+      "type": "number",
+      "description": "Planned budget amount"
+    },
+    "actual_amount": {
+      "type": "number",
+      "default": 0,
+      "description": "Actual spent amount"
+    },
+    "vendor": {
+      "type": "string",
+      "description": "Vendor or supplier name"
+    },
+    "paid": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether the item has been paid for"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes"
+    }
+  },
+  "required": [
+    "category",
+    "item_name",
+    "budgeted_amount"
+  ]
+}

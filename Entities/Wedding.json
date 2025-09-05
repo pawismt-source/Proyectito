@@ -1,0 +1,48 @@
+{
+  "name": "Wedding",
+  "type": "object",
+  "properties": {
+    "bride_name": {
+      "type": "string",
+      "description": "Bride's name"
+    },
+    "groom_name": {
+      "type": "string",
+      "description": "Groom's name"
+    },
+    "wedding_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Wedding date"
+    },
+    "ceremony_time": {
+      "type": "string",
+      "description": "Ceremony start time"
+    },
+    "reception_time": {
+      "type": "string",
+      "description": "Reception start time"
+    },
+    "total_budget": {
+      "type": "number",
+      "description": "Total wedding budget"
+    },
+    "guest_count": {
+      "type": "number",
+      "description": "Expected number of guests"
+    },
+    "theme": {
+      "type": "string",
+      "description": "Wedding theme or style"
+    },
+    "color_scheme": {
+      "type": "string",
+      "description": "Wedding color palette"
+    }
+  },
+  "required": [
+    "bride_name",
+    "groom_name",
+    "wedding_date"
+  ]
+}

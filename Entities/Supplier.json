@@ -1,0 +1,79 @@
+{
+  "name": "Supplier",
+  "type": "object",
+  "properties": {
+    "company_name": {
+      "type": "string",
+      "description": "Supplier company name"
+    },
+    "contact_person": {
+      "type": "string",
+      "description": "Primary contact person"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "description": "Contact email"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Contact phone number"
+    },
+    "website": {
+      "type": "string",
+      "description": "Company website"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "venue",
+        "catering",
+        "photography",
+        "flowers",
+        "music",
+        "attire",
+        "transportation",
+        "decorations",
+        "stationery",
+        "rings",
+        "planning"
+      ],
+      "description": "Service category"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "researching",
+        "contacted",
+        "quote_received",
+        "booked",
+        "contract_signed",
+        "paid"
+      ],
+      "default": "researching",
+      "description": "Current status with supplier"
+    },
+    "quoted_price": {
+      "type": "number",
+      "description": "Quoted price from supplier"
+    },
+    "final_price": {
+      "type": "number",
+      "description": "Final agreed price"
+    },
+    "rating": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 5,
+      "description": "Rating out of 5 stars"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes about supplier"
+    }
+  },
+  "required": [
+    "company_name",
+    "category"
+  ]
+}

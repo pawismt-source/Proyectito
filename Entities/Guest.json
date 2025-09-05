@@ -1,0 +1,75 @@
+{
+  "name": "Guest",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "description": "Guest's full name"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "description": "Guest's email address"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Guest's phone number"
+    },
+    "address": {
+      "type": "string",
+      "description": "Guest's mailing address"
+    },
+    "rsvp_status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "attending",
+        "not_attending",
+        "maybe"
+      ],
+      "default": "pending",
+      "description": "RSVP response status"
+    },
+    "plus_one": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether guest has a plus one"
+    },
+    "plus_one_name": {
+      "type": "string",
+      "description": "Name of plus one if applicable"
+    },
+    "dietary_restrictions": {
+      "type": "string",
+      "description": "Any dietary restrictions or preferences"
+    },
+    "group": {
+      "type": "string",
+      "enum": [
+        "family_bride",
+        "family_groom",
+        "friends_bride",
+        "friends_groom",
+        "work",
+        "other"
+      ],
+      "description": "Guest category/group"
+    },
+    "invited_to": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "ceremony",
+          "reception",
+          "rehearsal"
+        ]
+      },
+      "description": "Which events the guest is invited to"
+    }
+  },
+  "required": [
+    "full_name",
+    "group"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "name": "Task",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Task title"
+    },
+    "description": {
+      "type": "string",
+      "description": "Detailed task description"
+    },
+    "due_date": {
+      "type": "string",
+      "format": "date",
+      "description": "When the task should be completed"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "not_started",
+        "in_progress",
+        "completed"
+      ],
+      "default": "not_started",
+      "description": "Task completion status"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "urgent"
+      ],
+      "default": "medium",
+      "description": "Task priority level"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "venue",
+        "catering",
+        "photography",
+        "flowers",
+        "music",
+        "attire",
+        "transportation",
+        "decorations",
+        "stationery",
+        "rings",
+        "honeymoon",
+        "admin"
+      ],
+      "description": "Task category"
+    },
+    "assigned_to": {
+      "type": "string",
+      "enum": [
+        "bride",
+        "groom",
+        "both",
+        "wedding_party",
+        "family",
+        "vendor"
+      ],
+      "description": "Who is responsible for the task"
+    }
+  },
+  "required": [
+    "title",
+    "due_date",
+    "category"
+  ]
+}

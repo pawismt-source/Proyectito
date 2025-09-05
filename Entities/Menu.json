@@ -1,0 +1,60 @@
+{
+  "name": "Menu",
+  "type": "object",
+  "properties": {
+    "course_type": {
+      "type": "string",
+      "enum": [
+        "appetizer",
+        "salad",
+        "soup",
+        "main_course",
+        "dessert",
+        "beverage",
+        "cocktail"
+      ],
+      "description": "Type of course"
+    },
+    "dish_name": {
+      "type": "string",
+      "description": "Name of the dish"
+    },
+    "description": {
+      "type": "string",
+      "description": "Dish description"
+    },
+    "dietary_info": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "vegetarian",
+          "vegan",
+          "gluten_free",
+          "dairy_free",
+          "nut_free",
+          "halal",
+          "kosher"
+        ]
+      },
+      "description": "Dietary information"
+    },
+    "price_per_person": {
+      "type": "number",
+      "description": "Cost per person for this item"
+    },
+    "selected": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether this item is selected for the menu"
+    },
+    "supplier_id": {
+      "type": "string",
+      "description": "ID of the catering supplier"
+    }
+  },
+  "required": [
+    "course_type",
+    "dish_name"
+  ]
+}
